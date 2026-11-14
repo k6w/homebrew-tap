@@ -1,28 +1,28 @@
 class Baton < Formula
   desc "One terminal for all your coding agents, working as a team"
   homepage "https://github.com/k6w/baton"
-  version "0.3.6"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/k6w/baton/releases/download/v0.3.6/baton-darwin-arm64.tar.gz"
-      sha256 "6961d0a75efa0c0823429efb4b3aa86ad3a9a1f721d41255e379575cda11feff"
+      url "https://github.com/k6w/baton/releases/download/v0.4.0/baton-darwin-arm64.tar.gz"
+      sha256 "c63416c95750a225858367f19eaf9fbee0e3db5e883220bda3fb6aebcc3b9e21"
     end
     on_intel do
-      url "https://github.com/k6w/baton/releases/download/v0.3.6/baton-darwin-x64.tar.gz"
-      sha256 "16ed8ca86f3203fafb35fb52276c2ef36f3d624a646e8d8bb999c3220e6446b0"
+      url "https://github.com/k6w/baton/releases/download/v0.4.0/baton-darwin-x64.tar.gz"
+      sha256 "5cc9dfe7f915aaa63055181b22ab2959e2b57e565d2bdb3cfe4958c915d29489"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/k6w/baton/releases/download/v0.3.6/baton-linux-arm64.tar.gz"
-      sha256 "bb712ba193617db2e251a51851f64636c86a3e9eb9eb16cbe6a61cf1fc54d744"
+      url "https://github.com/k6w/baton/releases/download/v0.4.0/baton-linux-arm64.tar.gz"
+      sha256 "36547f8ac7594b583f1f4e6d6a94e2cc032de1fc80320675eba14c112808bd0d"
     end
     on_intel do
-      url "https://github.com/k6w/baton/releases/download/v0.3.6/baton-linux-x64.tar.gz"
-      sha256 "7bf3436bbfe8d47faa55fef22529a07e8e28d1be4df4d7024947bd35a1a3cc6d"
+      url "https://github.com/k6w/baton/releases/download/v0.4.0/baton-linux-x64.tar.gz"
+      sha256 "d90c0c4c540341465eea913b062dadcc7c975d0cbaf5da41fa7f52e0b7d393a9"
     end
   end
 
